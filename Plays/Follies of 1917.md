@@ -3,7 +3,7 @@
 ## SCENE 1.
 (Music Room of Pat Moran's home)
 
-Song ..................Pat Moran
+Song—Pat Moran
 
 > There's a Baker down  
 > In Quakertown  
@@ -30,7 +30,7 @@ MR. WEAVER
 ## SCENE 3.
 (Music room in the home of Cornelius McGillicuddy.)
 
-Song ..................Connie Mack
+Song—Connie Mack
 
 > I do not know who'll land on top;
 > I do not care a rip.
@@ -40,13 +40,13 @@ Song ..................Connie Mack
 ## SCENE 4.
 (Infield at the Polo Grounds.)
 
-HERR ZIMMERMAN, having popped the side out again, walks toward his position  
-"You ain't showed me nothin', Sy-cot."
+HERR ZIMMERMAN  
+(having popped the side out again, walks toward his position) "You ain't showed me nothin', Sy-cot."
 
 ## SCENE 5.
 (Comiskey Park. A Saturday afternoon in October.)
 
-Song ..................Chorus of White Sox
+Song—Chorus of White Sox
 
 > Of all the men New York has got
 >     There's none as sweet as Sallee.

@@ -1,6 +1,6 @@
 ## The Baker Defense
 
-Scene—Home of Mr. and Mrs. Brown in Evanston  
+Scene—Home of Mr. and Mrs. Brown in Evanston.  
 Time—Sunday morning in January.
 
 MRS. B.  

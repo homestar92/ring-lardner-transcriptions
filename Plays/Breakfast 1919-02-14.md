@@ -14,7 +14,7 @@ LE PÈRE
 They eat all meals; that's why they're big.
 
 JIM  
-How are you bigger than Uncle Frank and he's an officer. Bees[^1] you eat more than him?
+How are you bigger than Uncle Frank and he's an officer. Bees* you eat more than him?
 
 LE PÈRE  
 I'd hardly say so.
@@ -63,7 +63,7 @@ I'll think till I'm five years old then I'll tell you.
 ---
 
 BILL  
-If you give me two pennies, do you know what I'll do with them? I'll throw them right out the window. Because I don't like two penniees.
+If you give me two pennies, do you know what I'll do with them? I'll throw them right out the window. Because I don't like two pennies.
 
 JIM  
 If you throw them out the window I guess the mans will pick them up.
@@ -115,4 +115,4 @@ I can see all over the world.
 
 ---
 
-[^1]: Because
+*Because

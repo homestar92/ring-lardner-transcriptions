@@ -1,3 +1,5 @@
+Note—Mr. Campanini has asked S. S. Prokofleff to write an opera. The Wake offers him this libretto to work on.—Ed.
+
 ## Characters
 Fred, a Texas steer. (Tenor)  
 Gus, A Bum steer. (Barytone)  

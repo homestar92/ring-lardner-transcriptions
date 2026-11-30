@@ -43,8 +43,8 @@ Say, keep still, kids, while I rhyme on one daddy:
 > Went to a giant to measure his size,  
 > But what to Mr. Daddy's surprise,  
 > The giant was much more bigger.
->
-> JIM  
+
+JIM  
 Do all big mens stay home on Sunday?
 
 LA MÈRE  

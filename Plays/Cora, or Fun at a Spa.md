@@ -153,6 +153,6 @@ That rat acts like he was poisoned.
 CORA  
 God! You ought to saw me last night!
 
-(End or Third Act)
+(End of Third Act)
 
 [^1]Mrs. Tyler appears only when one of the other characters is out of the city.

@@ -6,7 +6,7 @@ Bill, the son-of-a-gun.
 Scene—Breakfast
 
 BILL  
-But why didn't I get seomthing?
+But why didn't I get something?
 
 LE PÈRE  
 You did; you got a ball but it isn't your birthday. It's John and Jim's birthday.

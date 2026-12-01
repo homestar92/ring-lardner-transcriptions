@@ -2,7 +2,7 @@
 A Play in Five Acts
 
 ## Characters.
-t. John Ervine, an immmigrant.  
+St. John Ervine, an immmigrant.  
 Walter Winchell, a nun.  
 Heywood Broun, an usher at Roxy's.  
 Dorothy Thompson, a tackle.  

@@ -42,8 +42,7 @@ Yes, but I thought I was confessing to you.
 ## ACT V
 (A Couple of Salesmen enter. They are trying to sell Portable Houses. The rest of the cast don’t want Portable Houses.)
 
-REstT OF THE CAST
-
+REST OF THE CAST  
 We don’t want Portable Houses.
 
 (The Salesmen become hysterical and walk offstage left.)
